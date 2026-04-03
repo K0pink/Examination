@@ -1,0 +1,11 @@
+Model Information:
+* title:	Toyota GR GT
+* source:	https://sketchfab.com/3d-models/toyota-gr-gt-9e25a389d96c41f6be2ee63c430d4c30
+* author:	JUSTGAME (https://sketchfab.com/JUSTGAME)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Toyota GR GT" (https://sketchfab.com/3d-models/toyota-gr-gt-9e25a389d96c41f6be2ee63c430d4c30) by JUSTGAME (https://sketchfab.com/JUSTGAME) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
